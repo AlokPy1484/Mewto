@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import { ReactElement } from 'react';
 import { RippleDemo } from '../components/RippleCard';
+import OrbittingCircleCard, { OrbitingCirclesDemo } from '../components/OrbitingCirclesCard';
 
 
 export default function ServiceSection() {
@@ -22,7 +23,8 @@ export default function ServiceSection() {
                     />
 
                     {/* Short */}
-                    <ServiceCard />
+                    <ServiceCard
+                        component={<OrbitingCirclesDemo />} />
 
                     {/* Tall */}
                     <ServiceCard
