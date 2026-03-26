@@ -6,6 +6,10 @@ import { ArrowUpRight } from 'lucide-react';
 import { ReactElement } from 'react';
 import { RippleDemo } from '../components/RippleCard';
 import OrbittingCircleCard, { OrbitingCirclesDemo } from '../components/OrbitingCirclesCard';
+import { CardDemo as FeatureBlockAnimatedCard } from '../components/FeatureBlockAnimatedCard';
+import TerminalDemo from '@/components/terminal-demo';
+import CardSwapCard from '../components/CardSwapCard';
+import WorldMapDemo from '@/components/world-map-demo';
 
 
 export default function ServiceSection() {
@@ -29,10 +33,12 @@ export default function ServiceSection() {
                     {/* Tall */}
                     <ServiceCard
                         tall
+                        component={<WorldMapDemo />}
                     />
 
                     {/* Short */}
-                    <ServiceCard />
+                    <ServiceCard
+                        component={<TerminalDemo />} />
                 </div>
             </div>
         </section>
